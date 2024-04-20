@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 540" role="img" aria-labelledby="t d">
+<title id="t">Synthetic observations and signed residuals</title>
+<desc id="d">The upper panel compares readings to the fitted line. The lower panel shows observed minus fitted.</desc>
+<rect width="820" height="540" fill="#faf9f5"/>
+<g fill="#123449" font-family="sans-serif" font-size="15">
+<text x="40" y="42" font-size="23">Synthetic calibration</text>
+<text x="720" y="42" text-anchor="end">n = 10   ·   R² = 0.82988</text>
+<text x="40" y="70">Response</text>
+<text x="40" y="313">Residual</text>
+<text x="410" y="520" text-anchor="middle">Input level (dimensionless)</text>
+<path stroke="#ccd4d4" d="M100 90H720"/>
+<text x="92" y="95" text-anchor="end" font-size="12">12</text>
+<path stroke="#ccd4d4" d="M100 262H720"/>
+<text x="92" y="267" text-anchor="end" font-size="12">2</text>
+<path stroke="#ccd4d4" d="M100 398H720"/>
+<text x="92" y="403" text-anchor="end" font-size="12">0</text>
+<path stroke="#ccd4d4" d="M100 338H720"/>
+<text x="92" y="343" text-anchor="end" font-size="12">2.6</text>
+<path stroke="#ccd4d4" d="M100 458H720"/>
+<text x="92" y="463" text-anchor="end" font-size="12">-2.6</text>
+<text x="100.000" y="488" text-anchor="middle">0</text>
+<text x="720.000" y="488" text-anchor="middle">4</text>
+<path stroke="#16786b" stroke-width="3" d="M100 237.920L720 100.320"/>
+<circle id="reading-1" cx="100.000" cy="262.000" r="5" fill="#143e62"><title>Row 1 | x 0 | y 2 | residual -7/5</title></circle>
+<circle id="error-1" cx="100.000" cy="430.308" r="5" fill="#b34425"><title>Row 1 | x 0 | y 2 | residual -7/5</title></circle>
+<circle id="reading-2" cx="100.000" cy="227.600" r="5" fill="#143e62"><title>Row 2 | x 0 | y 4 | residual 3/5</title></circle>
+<circle id="error-2" cx="100.000" cy="384.154" r="5" fill="#b34425"><title>Row 2 | x 0 | y 4 | residual 3/5</title></circle>
+<circle id="reading-3" cx="255.000" cy="227.600" r="5" fill="#143e62"><title>Row 3 | x 1 | y 4 | residual -7/5</title></circle>
+<circle id="error-3" cx="255.000" cy="430.308" r="5" fill="#b34425"><title>Row 3 | x 1 | y 4 | residual -7/5</title></circle>
+<circle id="reading-4" cx="255.000" cy="193.200" r="5" fill="#143e62"><title>Row 4 | x 1 | y 6 | residual 3/5</title></circle>
+<circle id="error-4" cx="255.000" cy="384.154" r="5" fill="#b34425"><title>Row 4 | x 1 | y 6 | residual 3/5</title></circle>
+<circle id="reading-5" cx="410.000" cy="158.800" r="5" fill="#143e62"><title>Row 5 | x 2 | y 8 | residual 3/5</title></circle>
+<circle id="error-5" cx="410.000" cy="384.154" r="5" fill="#b34425"><title>Row 5 | x 2 | y 8 | residual 3/5</title></circle>
+<circle id="reading-6" cx="410.000" cy="124.400" r="5" fill="#143e62"><title>Row 6 | x 2 | y 10 | residual 13/5</title></circle>
+<circle id="error-6" cx="410.000" cy="338.000" r="5" fill="#b34425"><title>Row 6 | x 2 | y 10 | residual 13/5</title></circle>
+<circle id="reading-7" cx="565.000" cy="158.800" r="5" fill="#143e62"><title>Row 7 | x 3 | y 8 | residual -7/5</title></circle>
+<circle id="error-7" cx="565.000" cy="430.308" r="5" fill="#b34425"><title>Row 7 | x 3 | y 8 | residual -7/5</title></circle>
+<circle id="reading-8" cx="565.000" cy="124.400" r="5" fill="#143e62"><title>Row 8 | x 3 | y 10 | residual 3/5</title></circle>
+<circle id="error-8" cx="565.000" cy="384.154" r="5" fill="#b34425"><title>Row 8 | x 3 | y 10 | residual 3/5</title></circle>
+<circle id="reading-9" cx="720.000" cy="124.400" r="5" fill="#143e62"><title>Row 9 | x 4 | y 10 | residual -7/5</title></circle>
+<circle id="error-9" cx="720.000" cy="430.308" r="5" fill="#b34425"><title>Row 9 | x 4 | y 10 | residual -7/5</title></circle>
+<circle id="reading-10" cx="720.000" cy="90.000" r="5" fill="#143e62"><title>Row 10 | x 4 | y 12 | residual 3/5</title></circle>
+<circle id="error-10" cx="720.000" cy="384.154" r="5" fill="#b34425"><title>Row 10 | x 4 | y 12 | residual 3/5</title></circle>
+</g></svg>
